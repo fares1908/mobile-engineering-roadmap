@@ -10,23 +10,24 @@
 
 | الترتيب | المصدر | أمثلة |
 | --- | --- | --- |
-| 1 | **الدوكس الرسمية** (الشرح اللي الشركة نفسها بتكتبه) | [Android Developers](https://developer.android.com)، و[AOSP](https://source.android.com)، و[Apple Developer](https://developer.apple.com/documentation)، و[Flutter](https://docs.flutter.dev)، و[Dart](https://dart.dev) |
-| 2 | **المعايير** | الـ RFCs بتاعة [IETF](https://www.rfc-editor.org)، زي HTTP و TLS |
-| 3 | **الكود المفتوح نفسه** | كود [AOSP](https://cs.android.com)، وكود [Flutter](https://github.com/flutter/flutter) |
-| 4 | **كلام المهندسين اللي عملوا الحاجة** | [Android Developers Blog](https://android-developers.googleblog.com)، ومحاضرات [WWDC](https://developer.apple.com/videos/) |
+| 1 | **الدوكس الرسمية** (الشرح اللي الشركة نفسها بتكتبه) | [Android Developers](https://developer.android.com) · [AOSP](https://source.android.com) · [Apple Developer](https://developer.apple.com/documentation) · [Flutter](https://docs.flutter.dev) · [Dart](https://dart.dev) |
+| 2 | **المعايير** (الورق الرسمي اللي بيحدد البروتوكولات زي اللي بتشغّل النت) | [IETF RFCs](https://www.rfc-editor.org) |
+| 3 | **الكود المفتوح نفسه** | [AOSP code](https://cs.android.com) · [Flutter](https://github.com/flutter/flutter) |
+| 4 | **كلام المهندسين اللي عملوا الحاجة** | [Android Developers Blog](https://android-developers.googleblog.com) · [WWDC](https://developer.apple.com/videos/) |
 
 **دول مش مصدر لوحدهم:**
-- المقالات على Medium وأي مدونة شخصية.
-- Stack Overflow.
+
+- المقالات على ميديام، وأي مدونة شخصية.
+- ستاك أوفرفلو.
 - الفيديوهات والكورسات.
-- ChatGPT وأي أداة ذكاء اصطناعي.
+- شات جي بي تي، وأي أداة ذكاء اصطناعي.
 
 ممكن تبدأ منهم البحث، بس المعلومة ما تتكتبش في الريبو غير لما تتأكد من مصدر من الأربعة اللي فوق.
 
 ## المصدر بيتكتب إزاي
 
 - **جنب المعلومة**، أو في قسم «جبنا الكلام ده منين» في آخر الفصل، ومعاه المعلومة اللي جت منه.
-- **لو المعلومة بتختلف من إصدار لإصدار:** الإصدار بيتكتب، زي «من Android 12» أو «من iOS 17».
+- **لو المعلومة بتختلف من إصدار لإصدار:** الإصدار بيتكتب، زي «من أندرويد 12» أو «من آي أو إس 17».
 - **كل فصل في آخره تاريخ آخر مراجعة.** الدوكس الرسمية بتتغيّر، فلازم نعرف المعلومة اتأكدت إمتى.
 
 ## لما المصادر تختلف
@@ -56,7 +57,7 @@
   - [Accessibility service](https://developer.android.com/guide/topics/ui/accessibility/service)
   - [Security tips](https://developer.android.com/privacy-and-security/security-tips)
   - [Guide to app architecture](https://developer.android.com/topic/architecture)
-- **Apple:**
+- **أبل:**
   - [App and environment](https://developer.apple.com/documentation/uikit/app-and-environment)
   - [Scenes](https://developer.apple.com/documentation/uikit/scenes)
   - [Traits](https://developer.apple.com/documentation/uikit/traits-and-the-trait-environment)
@@ -75,9 +76,9 @@
 
 ## لقيت غلط
 
-ده أهم حاجة ممكن تعملها للريبو.
+قولي. المعلومة الغلط في ريبو زي ده بتتنقل لناس كتير، فتصحيحها بيفرق.
 
-1. **افتح Issue** في الريبو.
+1. **افتح «إيشو» في الريبو**، من التبويبة اللي فوق اسمها «إيشوز».
 2. **اكتب فيه:**
    - الفصل.
    - الجملة الغلط.
