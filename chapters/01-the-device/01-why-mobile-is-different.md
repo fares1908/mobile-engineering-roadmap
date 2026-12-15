@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-> النسخة الإنجليزي هتنزل بعد ما النسخة دي تتراجع.
+> English: [01-why-mobile-is-different.en.md](01-why-mobile-is-different.en.md)
 
 # 1. ليه الموبايل مختلف عن الكمبيوتر؟
 

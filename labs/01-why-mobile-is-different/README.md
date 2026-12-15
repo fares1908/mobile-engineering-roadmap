@@ -1,5 +1,7 @@
 <div dir="rtl">
 
+> English: [README.en.md](README.en.md)
+
 # جرّب بإيدك 1: شوف حدود الموبايل بعينك
 
 > **الفصل:** [1. ليه الموبايل مختلف عن الكمبيوتر؟](../../chapters/01-the-device/01-why-mobile-is-different.md)
