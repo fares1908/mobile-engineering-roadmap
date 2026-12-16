@@ -483,7 +483,7 @@ This lab **hasn't been done on iOS yet**, because the equivalent tools there nee
 
 ## What's next
 
-- **Done with the lab?** Go on to chapter 2. What does the operating system do? It's still being written. Its outline is in the [curriculum](../../CURRICULUM.en.md).
+- **Done with the lab?** Go on to [chapter 2. What does the operating system do?](../../chapters/01-the-device/02-what-the-os-does.en.md)
 - **Something unclear?** Go back to [the chapter](../../chapters/01-the-device/01-why-mobile-is-different.en.md).
 
 ---

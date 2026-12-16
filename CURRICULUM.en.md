@@ -44,6 +44,8 @@ The curriculum was compared against these official indexes so no important topic
 
 ### 2. What does the operating system do?
 
+**[Read the chapter](chapters/01-the-device/02-what-the-os-does.en.md)** · **[Try it yourself](labs/02-what-the-os-does/README.en.md)**
+
 - Why we need something in the middle between the app and the hardware.
 - Its jobs: protection, sharing out the CPU and RAM, and managing the lifecycle of apps.
 - The layers: app, framework, system services, HAL, driver, and kernel.

@@ -498,7 +498,7 @@ No. Capacity = work per cycle × max frequency, and the big cores are designed t
 ## What's next
 
 1. **If you haven't done the lab yet:** [Try it yourself 1](../../labs/01-why-mobile-is-different/README.en.md).
-2. **Next chapter:** Chapter 2. What does the operating system do? It's still being written. Its outline is in the [curriculum](../../CURRICULUM.en.md).
+2. **Next chapter:** [Chapter 2. What does the operating system do?](02-what-the-os-does.en.md)
 
 ---
 
