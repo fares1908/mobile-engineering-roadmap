@@ -54,6 +54,8 @@ The curriculum was compared against these official indexes so no important topic
 
 ### 3. Android internals
 
+**[Read the chapter](chapters/01-the-device/03-android-internals.en.md)** · **[Try it yourself](labs/03-android-internals/README.en.md)**
+
 - The Linux kernel and the drivers.
 - The HAL.
 - Native libraries and ART.

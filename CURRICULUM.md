@@ -56,6 +56,8 @@
 
 ### 3. أندرويد من جوه
 
+**[اقرا الشابتر](chapters/01-the-device/03-android-internals.md)** · **[جرّب بإيدك](labs/03-android-internals/README.md)**
+
 - الكيرنل بتاع لينكس، والدرايفرز.
 - الهال.
 - المكتبات النيتف، وآرت.

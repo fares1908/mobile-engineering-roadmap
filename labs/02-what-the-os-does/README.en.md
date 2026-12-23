@@ -550,7 +550,7 @@ This lab **hasn't been done on iOS yet**, because the equivalent there needs a M
 
 ## What's next
 
-- **Done with the lab?** Go to chapter 3. Android from the inside. It's still being written. Its outline is in the [curriculum](../../CURRICULUM.en.md).
+- **Done with the lab?** Go on to [chapter 3. Android internals](../../chapters/01-the-device/03-android-internals.en.md)
 - **Something unclear?** Go back to [the chapter](../../chapters/01-the-device/02-what-the-os-does.en.md).
 
 ---

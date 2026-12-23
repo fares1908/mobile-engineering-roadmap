@@ -536,7 +536,7 @@ The system, not the app. The Android documentation says it decides based on whic
 ## What's next
 
 1. **If you haven't done the lab yet:** [Try it yourself 2](../../labs/02-what-the-os-does/README.en.md).
-2. **Next chapter:** Chapter 3. Android from the inside. It's still being written. Its outline is in the [curriculum](../../CURRICULUM.en.md).
+2. **Next chapter:** [Chapter 3. Android internals](03-android-internals.en.md)
 
 ---
 
