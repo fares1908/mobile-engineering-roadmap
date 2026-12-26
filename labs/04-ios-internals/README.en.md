@@ -227,7 +227,7 @@ That's about 3.9 MB.
 
 **But look at what got terminated:** a daemon, not an app. So jetsam terminates parts of the system too.
 
-**On the computer, I counted the whole file.** It had 349 processes, and 150 of them had a reason. So this time the system terminated 150 processes at once. Most of them had this reason:
+**On the computer, I counted the whole file.** It had 349 processes, and 150 of them had a reason. So this time the system terminated 150 processes at once. Of those, 115 were idle daemons, like the first one. Most of them had this reason:
 
 `long-idle-exit`
 
