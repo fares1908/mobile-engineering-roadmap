@@ -70,6 +70,8 @@ The curriculum was compared against these official indexes so no important topic
 
 ### 4. iOS internals
 
+**[Read the chapter](chapters/01-the-device/04-ios-internals.en.md)** · **[Try it yourself](labs/04-ios-internals/README.en.md)**
+
 - Darwin and its kernel:
   - XNU
 - The frameworks.

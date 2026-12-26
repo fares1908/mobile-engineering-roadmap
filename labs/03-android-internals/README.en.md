@@ -476,7 +476,7 @@ exit
 
 ## What about iOS?
 
-This lab is Android only. iOS internals are the subject of chapter 4.
+This lab is Android only. iOS internals are the subject of [chapter 4](../../chapters/01-the-device/04-ios-internals.en.md), which has [its own lab](../04-ios-internals/README.en.md).
 
 ## What you should take away
 
@@ -517,7 +517,7 @@ This lab is Android only. iOS internals are the subject of chapter 4.
 
 ## What's next
 
-- **Done with the lab?** Go to chapter 4. iOS internals. It's still being written. Its outline is in the [curriculum](../../CURRICULUM.en.md).
+- **Done with the lab?** Go on to [chapter 4. iOS internals](../../chapters/01-the-device/04-ios-internals.en.md)
 - **Something unclear?** Go back to [the chapter](../../chapters/01-the-device/03-android-internals.en.md).
 
 ---

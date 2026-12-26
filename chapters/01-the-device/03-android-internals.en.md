@@ -380,7 +380,7 @@ You can see the date of your phone's last update in Settings: "About phone", the
 
 ### iOS
 
-This chapter is about Android. iOS internals are in chapter 4. But in [chapter 2](02-what-the-os-does.en.md) we saw that Apple has two of the same ideas:
+This chapter is about Android. iOS internals are in [chapter 4](04-ios-internals.en.md). But in [chapter 2](02-what-the-os-does.en.md) we saw that Apple has two of the same ideas:
 
 | Idea | Android | iOS |
 | --- | --- | --- |
@@ -561,7 +561,7 @@ A Mainline module was updated through Google Play, such as ART, media, or the DN
 ## What's next
 
 1. **If you haven't done the lab yet:** [Try it yourself 3](../../labs/03-android-internals/README.en.md).
-2. **Next chapter:** Chapter 4. iOS internals. It's still being written. Its outline is in the [curriculum](../../CURRICULUM.en.md).
+2. **Next chapter:** [Chapter 4. iOS internals](04-ios-internals.en.md)
 
 ---
 

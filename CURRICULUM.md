@@ -72,6 +72,8 @@
 
 ### 4. آي أو إس من جوه
 
+**[اقرا الشابتر](chapters/01-the-device/04-ios-internals.md)** · **[جرّب بإيدك](labs/04-ios-internals/README.md)**
+
 - داروين، والكيرنل بتاعه:
   - XNU
 - الفريموركس.
